@@ -52,7 +52,7 @@
 ## 3. Визуализация плана
 
 Диаграмма Ганта проекта:  
-[Family Task Manager Roadmap](https://github.com/whylwix/family-task-manager-srs/projects/1)
+[Family Task Manager Roadmap][(https://github.com/whylwix/family-task-manager-srs/projects/1)](https://github.com/users/whylwix/projects/1/views/2)
 
 ## 4. Ключевые метрики
 
