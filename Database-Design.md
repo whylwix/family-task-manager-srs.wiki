@@ -6,7 +6,7 @@
 ## 2. ER-диаграмма
 ![ER Diagram](https://github.com/whylwix/family-task-manager-srs/raw/main/docs/database/family_task_manager_er_diagram.png)
 
-[Скачать SVG версию](docs/database/family_task_manager_er_diagram.svg)
+[Скачать SVG версию](https://github.com/whylwix/family-task-manager-srs/blob/main/docs/database/family_task_manager_er_diagram.svg)
 
 ## 3. Нормализация до 3NF
 
