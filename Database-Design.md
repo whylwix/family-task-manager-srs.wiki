@@ -4,7 +4,7 @@
 Приложение для управления домашними задачами с распределением обязанностей между членами семьи, системой баллов и отслеживанием прогресса.
 
 ## 2. ER-диаграмма
-![ER Diagram](https://github.com/ваш-логин/family-task-manager-srs/raw/main/docs/database/family_task_manager_er_diagram.png)
+![ER Diagram](https://github.com/whylwix/family-task-manager-srs/raw/main/docs/database/family_task_manager_er_diagram.png)
 
 [Скачать SVG версию](docs/database/family_task_manager_er_diagram.svg)
 
